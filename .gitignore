@@ -4,4 +4,4 @@ __pycache__/
 .env
 data/*.db
 data/*.parquet
-data/*.csv
+data/*.csv.env
